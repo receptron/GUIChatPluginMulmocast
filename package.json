@@ -36,9 +36,9 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.1.11",
-    "@mulmocast/types": "^2.21.0",
-    "mulmocast": "^2.23.0",
-    "mulmocast-viewer": "^0.2.4",
+    "@mulmocast/types": "^2.25.0",
+    "mulmocast": "^2.25.0",
+    "mulmocast-viewer": "^1.0.1",
     "uuid": "^14.0.3"
   },
   "devDependencies": {
