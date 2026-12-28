@@ -35,7 +35,6 @@
     "format:check": "prettier --check \"{src,demo,tests}/**/*.{ts,tsx,vue,json,css}\" \"*.{ts,js,json}\""
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.13",
     "@mulmocast/types": "^2.25.0",
     "mulmocast": "^2.25.0",
     "mulmocast-viewer": "^1.0.2",
