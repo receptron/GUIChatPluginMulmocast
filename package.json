@@ -73,8 +73,8 @@
   },
   "license": "MIT",
   "resolutions": {
-    "minimatch": "^11.0.5",
-    "glob": "^14.0.4"
+    "minimatch": "^11.0.33",
+    "glob": "^15.0.21"
   },
   "engines": {
     "node": ">=22"
